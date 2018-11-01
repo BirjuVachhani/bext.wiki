@@ -48,3 +48,5 @@ alertDialog {
     }
 }
 ```
+
+For more information, look at the [AlertDialogExtensions.kt](https://github.com/BirjuVachhani/bext/blob/master/bext/src/main/java/com/bext/AlertDialogExtensions.kt) file.

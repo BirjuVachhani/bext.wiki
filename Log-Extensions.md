@@ -18,3 +18,5 @@ logI("This is a log of type Info.")
 logW("This is a log of type Warning.")
 logE("This is a log of type Error.")
 ```
+
+For more information, look at the [LogExtensions.kt](https://github.com/BirjuVachhani/bext/blob/master/bext/src/main/java/com/bext/LogExtensions.kt) file.

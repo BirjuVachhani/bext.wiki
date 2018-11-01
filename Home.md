@@ -7,6 +7,7 @@ Please note that the library is still under development. More extensions will be
 Here are the available Class Extensions:
 * [AlertDialog Extensions](https://github.com/BirjuVachhani/bext/wiki/AlertDialog-Extensions)
 * [Log Extensions](https://github.com/BirjuVachhani/bext/wiki/Log-Extensions)
+* [Toast Extensions](https://github.com/BirjuVachhani/bext/wiki/Toast-Extensions)
 
 ## Licence
 
