@@ -7,6 +7,7 @@ editText.toFloat()
 editText.toLong()
 editText.toDouble()
 
+//This one validates emails
 editText.isValidEmail()
 ```
 
@@ -60,16 +61,16 @@ editText.textWatcher {
 ```kotlin
 editText.setOnEditorActionListener { v, actionId, event ->
         if (actionId == EditorInfo.IME_ACTION_DONE) {
-            func(this.textString())
+            //do something here
         }
-        return@setOnEditorActionListener consume
+        return@setOnEditorActionListener true
     }
 ```
 
 ### Extension
 
 ```kotlin
-editText.imeActionListener(EditorInfo.IME_ACTION_DONE, true) {
+editText.imeActionListener(action = EditorInfo.IME_ACTION_DONE, consume = true) {
     text ->
     log(text)
 }
