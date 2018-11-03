@@ -75,3 +75,5 @@ editText.imeActionListener(action = EditorInfo.IME_ACTION_DONE, consume = true) 
     log(text)
 }
 ```
+
+For more information, look at the [EditTextExtensions.kt](https://github.com/BirjuVachhani/bext/blob/master/bext/src/main/java/com/bext/EditTextExtensions.kt) file.

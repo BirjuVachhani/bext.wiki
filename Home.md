@@ -9,6 +9,7 @@ Here are the available Class Extensions:
 * [EditText Extensions](https://github.com/BirjuVachhani/bext/wiki/EditText-Extensions)
 * [Log Extensions](https://github.com/BirjuVachhani/bext/wiki/Log-Extensions)
 * [Toast Extensions](https://github.com/BirjuVachhani/bext/wiki/Toast-Extensions)
+* [View Extensions](https://github.com/BirjuVachhani/bext/wiki/View-Extensions)
 
 ## Licence
 
