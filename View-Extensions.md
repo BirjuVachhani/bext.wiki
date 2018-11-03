@@ -30,7 +30,7 @@ view.isInvisible()
 ### Hide Keyboard Easily
 
 ```kotlin
-view.hideKeyboard()l̥
+view.hideKeyboard()
 ```
 
 For more information, look at the [ViewExtensions.kt](https://github.com/BirjuVachhani/bext/blob/master/bext/src/main/java/com/bext/ViewExtensions.kt) file.
