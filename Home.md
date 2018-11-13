@@ -5,6 +5,7 @@ bext is a kotlin extensions library which makes it very easy to write short and 
 Please note that the library is still under development. More extensions will be added soon.
 
 Here are the available Class Extensions:
+* [Activity Extensions](https://github.com/BirjuVachhani/bext/wiki/Activity-Extensions)
 * [AlertDialog Extensions](https://github.com/BirjuVachhani/bext/wiki/AlertDialog-Extensions)
 * [Log Extensions](https://github.com/BirjuVachhani/bext/wiki/Log-Extensions)
 * [Toast Extensions](https://github.com/BirjuVachhani/bext/wiki/Toast-Extensions)
