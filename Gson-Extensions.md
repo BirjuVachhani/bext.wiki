@@ -3,7 +3,15 @@
 ### Clone Any object right away
 
 ```kotlin
-    car.className() // returns class name string
+    val car = Car()
+    val car2 = car.createClone()
 ```
 
-For more information, look at the [GenericExtensions.kt](https://github.com/BirjuVachhani/bext/blob/master/bext/src/main/java/com/bext/GenericExtensions.kt) file.
+### Clone ArrayList
+
+```kotlin
+    val list = ArrayList<Car>()
+    val newList = list.createClone()
+```
+
+For more information, look at the [GsonExtensions.kt](https://github.com/BirjuVachhani/bext/blob/master/bext/src/main/java/com/bext/GsonExtensions.kt) file.
