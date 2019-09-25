@@ -1,6 +1,7 @@
 ##  Examples
 
 ### Clone Any object right away
+Gson uses **serialization** and **deserialization** to clone objects. So Any property that can't be serialized or outside of gson's scope won't be cloned.
 
 ```kotlin
     val car = Car()
