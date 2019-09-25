@@ -19,5 +19,4 @@ Here are the available Class Extensions:
 
 ## Bext Arch
 
-* [Activity Extensions](https://github.com/BirjuVachhani/bext/wiki)
-* [Fragment Extensions](https://github.com/BirjuVachhani/bext/wiki)
+* [LiveData Extensions](https://github.com/BirjuVachhani/bext/wiki/LiveDataExtensions)
