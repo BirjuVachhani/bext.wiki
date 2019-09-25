@@ -18,3 +18,7 @@ Here are the available Class Extensions:
 ## Bext Arch
 
 * [LiveData Extensions](https://github.com/BirjuVachhani/bext/wiki/LiveDataExtensions)
+
+## Bext Common
+
+* [Gson Extensions](https://github.com/BirjuVachhani/bext/wiki/GsonExtensions)
