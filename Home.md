@@ -1,8 +1,34 @@
-# Base Extensions - v2.0.0
+# Base Extensions - v2.0.2
 
-bext is a kotlin extensions library which makes it very easy to write short and clean code and saves a developer's life from being miserable. 
+A kotlin extensions library which makes it very easy to write short and clean code and saves a developer's life from being miserable. 
 
 Please note that the library is still under development. More extensions will be added soon.
+
+## 1. Bext Core
+
+Contains all the extensions related to Android standard packages including `AndroidX AppCompat`
+
+## Installation
+
+* Add the JitPack repository to your **project's build.gradle** file
+
+```
+allprojects {
+    repositories {
+        ...
+        maven { url 'https://jitpack.io' }
+    }
+}
+```
+
+* Add the dependency in your **app's build.gradle** file
+
+```
+dependencies {
+    implementation "com.github.BirjuVachhani.bext:bext-core:2.0.2"
+}
+```
+
 
 Here are the available Class Extensions:
 * [Activity Extensions](https://github.com/BirjuVachhani/bext/wiki/ActivityExtensions)
@@ -17,6 +43,69 @@ Here are the available Class Extensions:
 * [Toast Extensions](https://github.com/BirjuVachhani/bext/wiki/ToastExtensions)
 * [View Extensions](https://github.com/BirjuVachhani/bext/wiki/ViewExtensions)
 * [ViewPager Extensions](https://github.com/BirjuVachhani/bext/wiki/ViewPagerExtensions)
+
+<br/>
+<br/>
+
+## 2. Bext Arch
+
+Contains all the extensions related to Android Architecture components
+
+## Installation
+
+* Add the JitPack repository to your **project's build.gradle** file
+
+```
+allprojects {
+    repositories {
+        ...
+        maven { url 'https://jitpack.io' }
+    }
+}
+```
+
+* Add the dependency in your **app's build.gradle** file
+
+```
+dependencies {
+    implementation "com.github.BirjuVachhani.bext:bext-arch:2.0.2"
+}
+```
+
+
+Here are the available Class Extensions:
+* [LiveData Extensions](https://github.com/BirjuVachhani/bext/wiki/LiveDataExtensions)
+
+<br/>
+<br/>
+
+## 3. Bext Common
+Contains all the extensions related to common android libraries
+
+## Installation
+
+* Add the JitPack repository to your **project's build.gradle** file
+
+```
+allprojects {
+    repositories {
+        ...
+        maven { url 'https://jitpack.io' }
+    }
+}
+```
+
+* Add the dependency in your **app's build.gradle** file
+
+```
+dependencies {
+    implementation "com.github.BirjuVachhani.bext:bext-common:2.0.2"
+}
+```
+
+
+Here are the available Class Extensions:
+* [Gson Extensions](https://github.com/BirjuVachhani/bext/wiki/GsonExtensions)
 
 ## Licence
 
