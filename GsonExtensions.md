@@ -15,4 +15,4 @@ Gson uses **serialization** and **deserialization** to clone objects. So Any pro
     val newList = list.createClone()
 ```
 
-For more information, look at the [GsonExtensions.kt](https://github.com/BirjuVachhani/bext/blob/master/bext/src/main/java/com/bext/GsonExtensions.kt) file.
+For more information, look at the [GsonExtensions.kt](https://github.com/BirjuVachhani/bext/blob/master/bext-common/src/main/java/com/bext/GsonExtensions.kt) file.
