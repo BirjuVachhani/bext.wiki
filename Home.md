@@ -25,7 +25,7 @@ allprojects {
 
 ```
 dependencies {
-    implementation "com.github.BirjuVachhani.bext:bext-core:2.0.2"
+    implementation "com.github.BirjuVachhani.bext:bext-core:2.1.0"
 }
 ```
 
@@ -68,7 +68,7 @@ allprojects {
 
 ```
 dependencies {
-    implementation "com.github.BirjuVachhani.bext:bext-arch:2.0.2"
+    implementation "com.github.BirjuVachhani.bext:bext-arch:2.1.0"
 }
 ```
 
@@ -99,23 +99,41 @@ allprojects {
 
 ```
 dependencies {
-    // Core extensions from standard android packages
-    implementation "com.github.BirjuVachhani.bext:bext-core:2.1.0"
-    
-    // Extensions for Android Architecture components
-    implementation "com.github.BirjuVachhani.bext:bext-arch:2.1.0"
-    
-    // Extensions for common third-party libraries
     implementation "com.github.BirjuVachhani.bext:bext-common:2.1.0"
-    
-    // includes all the extensions
-    implementation "com.github.BirjuVachhani.bext:bext-all:2.1.0"
 }
 ```
 
 
 Here are the available Class Extensions:
 * [Gson Extensions](https://github.com/BirjuVachhani/bext/wiki/GsonExtensions)
+
+<br/>
+<br/>
+
+## 4. Bext All
+
+This dependency packs all the available module extensions in one module.
+
+## Installation
+
+* Add the JitPack repository to your **project's build.gradle** file
+
+```
+allprojects {
+    repositories {
+        ...
+        maven { url 'https://jitpack.io' }
+    }
+}
+```
+
+* Add the dependency in your **app's build.gradle** file
+
+```
+dependencies {
+    implementation "com.github.BirjuVachhani.bext:bext-all:2.1.0"
+}
+```
 
 ## Licence
 
