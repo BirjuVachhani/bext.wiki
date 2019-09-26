@@ -31,4 +31,14 @@ hasInternet() // returns Boolean
 layoutInflater // yes, it's a property!
 ```
 
+### Get Quality of the Internet Service.
+This extension can be used to know which type of internet connectivity is being used.
+
+Possible types are **Not Connected, WIFI, 2G, 3G, 4G and 5G**.
+
+```kotlin
+context.getQualityOfService() // requires Android Lollipop or higher
+```
+
+
 For more information, look at the [ContextExtensions.kt](https://github.com/BirjuVachhani/bext/blob/master/bext/src/main/java/com/bext/ContextExtensions.kt) file.
