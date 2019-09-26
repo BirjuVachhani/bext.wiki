@@ -99,7 +99,17 @@ allprojects {
 
 ```
 dependencies {
-    implementation "com.github.BirjuVachhani.bext:bext-common:2.0.2"
+    // Core extensions from standard android packages
+    implementation "com.github.BirjuVachhani.bext:bext-core:2.1.0"
+    
+    // Extensions for Android Architecture components
+    implementation "com.github.BirjuVachhani.bext:bext-arch:2.1.0"
+    
+    // Extensions for common third-party libraries
+    implementation "com.github.BirjuVachhani.bext:bext-common:2.1.0"
+    
+    // includes all the extensions
+    implementation "com.github.BirjuVachhani.bext:bext-all:2.1.0"
 }
 ```
 
