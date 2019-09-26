@@ -70,7 +70,12 @@ editText.setOnEditorActionListener { v, actionId, event ->
 ### Extension
 
 ```kotlin
-editText.imeActionListener(action = EditorInfo.IME_ACTION_DONE, consume = true) {
+editText.onActionDone(consume = true) { text -> /* Handle Action Done here */ }
+editText.onActionNext(consume = true) { text -> /* Handle Action Next here */ }
+editText.onActionSearch(consume = true) { text -> /* Handle Action Search here */ }
+
+// handle other actions easily
+editText.onActionSearch(action = EditorInfo.IME_ACTION_GO, consume = true) {
     text ->
     log(text)
 }
