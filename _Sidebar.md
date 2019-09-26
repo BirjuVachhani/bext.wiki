@@ -6,6 +6,7 @@
 Here are the available Class Extensions:
 * [Activity Extensions](https://github.com/BirjuVachhani/bext/wiki/ActivityExtensions)
 * [AlertDialog Extensions](https://github.com/BirjuVachhani/bext/wiki/AlertDialogExtensions)
+* [Bitmap Extensions](https://github.com/BirjuVachhani/bext/wiki/BitmapExtensions)
 * [Context Extensions](https://github.com/BirjuVachhani/bext/wiki/ContextExtensions)
 * [EditText Extensions](https://github.com/BirjuVachhani/bext/wiki/EditTextExtensions)
 * [Fragment Extensions](https://github.com/BirjuVachhani/bext/wiki/FragmentExtensions)
