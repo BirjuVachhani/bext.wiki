@@ -1,4 +1,4 @@
-# Base Extensions - v2.0.2
+# Base Extensions - v2.1.0
 
 A kotlin extensions library which makes it very easy to write short and clean code and saves a developer's life from being miserable. 
 
