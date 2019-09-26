@@ -22,7 +22,7 @@ mutableLiveData.immutable() // converts MutableLiveData instance to LiveData
 When the type of LiveData is not premitive and it is object type, some changes to the properties of that object doesn't trigger action on LiveData to notify observers about the change. This extension does exactly that.
 
 ```kotlin
-val mutableLiveData = MutableLiveData<MyCustomModel>().initWith(MyCustomModel())
+val mutableLiveData = MutableLiveData<MyCustomModel>(MyCustomModel())
 mutableLiveData.value?.someProperty = "modified value"
 mutableLiveData<MyCustomModel>().notify() // will notify all the observers about the change.
 ```
