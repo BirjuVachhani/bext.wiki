@@ -17,6 +17,7 @@ Here are the available Class Extensions:
 * [Toast Extensions](https://github.com/BirjuVachhani/bext/wiki/ToastExtensions)
 * [View Extensions](https://github.com/BirjuVachhani/bext/wiki/ViewExtensions)
 * [ViewPager Extensions](https://github.com/BirjuVachhani/bext/wiki/ViewPagerExtensions)
+* [Other Extensions](https://github.com/BirjuVachhani/bext/wiki/OtherExtensions)
 
 ## Bext Arch
 
