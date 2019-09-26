@@ -1,4 +1,4 @@
-##  Examples
+Note that these `SharedPreferences` extensions only supports primitive types.
 
 ### Write
 
